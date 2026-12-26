@@ -1,4 +1,4 @@
-[Türkçe](README.tr.md) | English
+Türkçe | [English](README.en.md)
 
 <div class="sag">
     <th><img alt="GitHub License" src="https://img.shields.io/github/license/suleymangunel/SIMan?style=plastic&label=License"></th>
@@ -8,50 +8,49 @@
 
 # SIMan
 
-I wrote SIMan in 2007 to manage SIM card contacts on Windows Mobile phones. It reads the contacts on the SIM and on the
-phone, copies them in either direction, and backs up the SIM's phonebook to a plain text file.
+SIMan'ı 2007'de, Windows Mobile telefonlarda SIM karttaki rehberi yönetmek için yazdım. SIM'deki ve telefondaki kişileri
+okuyor, iki yönde de kopyalıyor, SIM rehberini düz bir metin dosyasına yedekliyor.
 
-## What it does
+## Neler yapıyor?
 
-- **Reads both phonebooks.** You can look at the SIM, the phone, or both on the same screen.
-- **Copies between SIM and phone.** Either the contacts you tick or all of them at once. When copying to the SIM, I
-  shorten names to the length the card supports.
-- **Deletes contacts** you tick, from the SIM or from the phone.
-- **Backs up and restores the SIM.** The backup goes to `\rehber.txt` on the phone ("rehber" is Turkish for phonebook).
-  It's just a name on one line and the number on the next, so you can open and edit it anywhere.
-- **Shows what the card can hold:** phonebook size, how much of it is used, the longest name and number it accepts, and
-  its SMS storage.
+- **İki rehberi de okuyor.** SIM'i, telefonu ya da ikisini aynı ekranda görebiliyorsunuz.
+- **SIM ile telefon arasında kopyalıyor.** İster işaretlediğiniz kişileri, ister hepsini birden. SIM'e kopyalarken
+  isimleri kartın desteklediği uzunluğa göre kısaltıyorum.
+- **Kişi siliyor.** İşaretlediklerinizi SIM'den ya da telefondan siliyor.
+- **SIM'i yedekliyor ve geri yüklüyor.** Yedek, telefonda `\rehber.txt` dosyasına yazılıyor. Bir satırda isim, altında
+  numara var, yani her yerde açıp düzenleyebilirsiniz.
+- **Kartın kapasitesini gösteriyor:** rehberin boyutu, ne kadarının dolu olduğu, en uzun isim ve numara, SMS alanı.
 
-**Be careful with restore:** it doesn't add to what's on the SIM. It writes over the card's entries starting from the
-first one, then clears the rest. Take a backup first.
+**Geri yüklerken dikkat edin:** Yedek, karttakilerin üstüne ekleniyor sanmayın. İlk kayıttan başlayarak karttakilerin
+yerine yazıyor, kalanları da siliyor. Önce mutlaka yedek alın.
 
-## Screens
+## Ekranlar
 
-SIMan running in the Windows Mobile emulator. I used a stand-in for the SIM card, and the contacts are made up.
+SIMan, Windows Mobile emülatöründe çalışırken. SIM kartın yerine sahtesini koydum, kişiler de uydurma.
 
-| SIM contacts | SIM and phone | Copy menu | Card capacity |
+| SIM rehberi | SIM ve telefon | Kopyalama menüsü | Kart kapasitesi |
 |:---:|:---:|:---:|:---:|
-| <img src="docs/screens/sim.png" alt="Contacts stored on the SIM" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM and phone contacts on the same screen" width="176"> | <img src="docs/screens/copy-menu.png" alt="Menu for copying between SIM and phone" width="176"> | <img src="docs/screens/capacity.png" alt="Phonebook size, name and number limits, SMS storage" width="176"> |
+| <img src="docs/screens/sim.png" alt="SIM karttaki kişiler" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM ve telefon rehberi aynı ekranda" width="176"> | <img src="docs/screens/copy-menu.png" alt="SIM ile telefon arasında kopyalama menüsü" width="176"> | <img src="docs/screens/capacity.png" alt="Rehber boyutu, isim ve numara sınırları, SMS alanı" width="176"> |
 
-## How I built it
+## Nasıl yazdım?
 
-It's C# on .NET Compact Framework 2.0, for Windows Mobile Smartphone. .NET had no ready-made way to reach the SIM
-phonebook, so I call the SIM Manager functions in `cellcore.dll` directly through P/Invoke. Phone contacts go through
-Microsoft's PocketOutlook library. The menus are in Turkish.
+C# ile, .NET Compact Framework 2.0 üzerinde, Windows Mobile Smartphone için yazdım. .NET'te SIM rehberine ulaşmanın hazır
+bir yolu olmadığından `cellcore.dll` içindeki SIM Manager fonksiyonlarını P/Invoke ile doğrudan çağırıyorum. Telefondaki
+kişilere ise Microsoft'un PocketOutlook kütüphanesiyle erişiyorum. Menüler Türkçe.
 
-| Path | What's in it |
+| Yol | İçinde ne var? |
 |---|---|
-| [`SIMan/SIMan/SIM.cs`](SIMan/SIMan/SIM.cs) | The wrapper around the native SIM functions |
-| [`SIMan/SIMan/Form1.cs`](SIMan/SIMan/Form1.cs) | The screen and everything it does |
-| [`SIMan/SIManInstaller`](SIMan/SIManInstaller) | Installs it from a PC through ActiveSync |
-| [`SIMan/SIManSETUP`](SIMan/SIManSETUP) | The CAB package for the phone |
+| [`SIMan/SIMan/SIM.cs`](SIMan/SIMan/SIM.cs) | SIM fonksiyonlarını saran sınıf |
+| [`SIMan/SIMan/Form1.cs`](SIMan/SIMan/Form1.cs) | Ekran ve bütün işlemler |
+| [`SIMan/SIManInstaller`](SIMan/SIManInstaller) | Bilgisayardan ActiveSync ile kurulum |
+| [`SIMan/SIManSETUP`](SIMan/SIManSETUP) | Telefon için CAB paketi |
 
-If you want to talk to a SIM card from .NET Compact Framework, start with `SIM.cs`. It's short, and you can take it as it
-is.
+.NET Compact Framework'ten SIM kartla konuşmak istiyorsanız `SIM.cs` ile başlayın. Kısa bir dosya, olduğu gibi alıp
+kullanabilirsiniz.
 
-## Licence
+## Lisans
 
-MIT. Use it however you like, the details are in [`LICENSE`](LICENSE).
+MIT. Dilediğiniz gibi kullanın, ayrıntısı [`LICENSE`](LICENSE) dosyasında.
 
-I'm Süleyman Günel. If you're curious about my other handheld work from the Windows Mobile days, have a look at
-[OnlineBillingMobileClient](https://github.com/suleymangunel/OnlineBillingMobileClient).
+Ben Süleyman Günel. Windows Mobile günlerinden kalan diğer el terminali işimi merak ederseniz
+[OnlineBillingMobileClient](https://github.com/suleymangunel/OnlineBillingMobileClient) projeme göz atabilirsiniz.
