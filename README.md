@@ -25,6 +25,14 @@ phone, copies them in either direction, and backs up the SIM's phonebook to a pl
 **Be careful with restore:** it doesn't add to what's on the SIM. It writes over the card's entries starting from the
 first one, then clears the rest. Take a backup first.
 
+## Screens
+
+SIMan running in the Windows Mobile emulator. I used a stand-in for the SIM card, and the contacts are made up.
+
+| SIM contacts | SIM and phone | Copy menu | Card capacity |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screens/sim.png" alt="Contacts stored on the SIM" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM and phone contacts on the same screen" width="176"> | <img src="docs/screens/copy-menu.png" alt="Menu for copying between SIM and phone" width="176"> | <img src="docs/screens/capacity.png" alt="Phonebook size, name and number limits, SMS storage" width="176"> |
+
 ## How I built it
 
 It's C# on .NET Compact Framework 2.0, for Windows Mobile Smartphone. .NET had no ready-made way to reach the SIM

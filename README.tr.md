@@ -24,6 +24,14 @@ okuyor, iki yönde de kopyalıyor, SIM rehberini düz bir metin dosyasına yedek
 **Geri yüklerken dikkat edin:** Yedek, karttakilerin üstüne ekleniyor sanmayın. İlk kayıttan başlayarak karttakilerin
 yerine yazıyor, kalanları da siliyor. Önce mutlaka yedek alın.
 
+## Ekranlar
+
+SIMan, Windows Mobile emülatöründe çalışırken. SIM kartın yerine sahtesini koydum, kişiler de uydurma.
+
+| SIM rehberi | SIM ve telefon | Kopyalama menüsü | Kart kapasitesi |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screens/sim.png" alt="SIM karttaki kişiler" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM ve telefon rehberi aynı ekranda" width="176"> | <img src="docs/screens/copy-menu.png" alt="SIM ile telefon arasında kopyalama menüsü" width="176"> | <img src="docs/screens/capacity.png" alt="Rehber boyutu, isim ve numara sınırları, SMS alanı" width="176"> |
+
 ## Nasıl yazdım?
 
 C# ile, .NET Compact Framework 2.0 üzerinde, Windows Mobile Smartphone için yazdım. .NET'te SIM rehberine ulaşmanın hazır
