@@ -28,9 +28,9 @@ yerine yazıyor, kalanları da siliyor. Önce mutlaka yedek alın.
 
 SIMan, Windows Mobile emülatöründe çalışırken. SIM kartın yerine sahtesini koydum, kişiler de uydurma.
 
-| SIM rehberi | SIM ve telefon | Kopyalama menüsü | Kart kapasitesi |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/screens/sim.png" alt="SIM karttaki kişiler" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM ve telefon rehberi aynı ekranda" width="176"> | <img src="docs/screens/copy-menu.png" alt="SIM ile telefon arasında kopyalama menüsü" width="176"> | <img src="docs/screens/capacity.png" alt="Rehber boyutu, isim ve numara sınırları, SMS alanı" width="176"> |
+| SIM rehberi | SIM ve telefon | Kopyalama menüsü | Kart kapasitesi | Hakkında |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screens/sim.png" alt="SIM karttaki kişiler" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM ve telefon rehberi aynı ekranda" width="176"> | <img src="docs/screens/copy-menu.png" alt="SIM ile telefon arasında kopyalama menüsü" width="176"> | <img src="docs/screens/capacity.png" alt="Rehber boyutu, isim ve numara sınırları, SMS alanı" width="176"> | <img src="docs/screens/about.png" alt="Programın Hakkında ekranı: Süleyman Günel ve sorumluluk notu" width="176"> |
 
 ## Nasıl yazdım?
 

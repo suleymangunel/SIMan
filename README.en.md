@@ -29,9 +29,9 @@ first one, then clears the rest. Take a backup first.
 
 SIMan running in the Windows Mobile emulator. I used a stand-in for the SIM card, and the contacts are made up.
 
-| SIM contacts | SIM and phone | Copy menu | Card capacity |
-|:---:|:---:|:---:|:---:|
-| <img src="docs/screens/sim.png" alt="Contacts stored on the SIM" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM and phone contacts on the same screen" width="176"> | <img src="docs/screens/copy-menu.png" alt="Menu for copying between SIM and phone" width="176"> | <img src="docs/screens/capacity.png" alt="Phonebook size, name and number limits, SMS storage" width="176"> |
+| SIM contacts | SIM and phone | Copy menu | Card capacity | About |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screens/sim.png" alt="Contacts stored on the SIM" width="176"> | <img src="docs/screens/sim-and-phone.png" alt="SIM and phone contacts on the same screen" width="176"> | <img src="docs/screens/copy-menu.png" alt="Menu for copying between SIM and phone" width="176"> | <img src="docs/screens/capacity.png" alt="Phonebook size, name and number limits, SMS storage" width="176"> | <img src="docs/screens/about.png" alt="The About screen: Süleyman Günel and a disclaimer" width="176"> |
 
 ## How I built it
 
